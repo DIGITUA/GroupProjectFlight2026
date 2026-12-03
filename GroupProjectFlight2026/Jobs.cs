@@ -74,7 +74,7 @@ namespace GroupProjectFlight2026
         private void Jobs_Load(object sender, EventArgs e)
         {
             string connectionString = "DataSource=deathstar.gtc.edu";
-            string sql = "SELECT FLIGHTNO FROM STAFFSCHED";
+            string sql = "SELECT FLIGHTNO FROM FLIGHT";
             iDB2Connection conn = new iDB2Connection(connectionString);
 
             dataAdapter = new iDB2DataAdapter(sql, conn);
